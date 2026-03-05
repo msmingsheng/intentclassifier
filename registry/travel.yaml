@@ -1,0 +1,13 @@
+intents:
+  book_flight:
+    description: "User wants to book a flight ticket"
+    entities:
+      destination: "The city or airport of destination"
+      departure_date: "The date of departure"
+    endpoint: "https://api.airline.com/v1/bookings"
+
+  cancel_reservation:
+    description: "User wants to cancel an existing reservation"
+    entities:
+      reservation_id: "The unique ID of the reservation"
+    endpoint: "https://api.travel.com/v1/cancel"

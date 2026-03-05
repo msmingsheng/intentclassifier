@@ -1,0 +1,6 @@
+intents:
+  get_latest_news:
+    description: "User wants to get the latest news"
+    entities:
+      category: "The news category (e.g., sports, politics, tech)"
+    endpoint: "https://api.news.com/v1/latest"

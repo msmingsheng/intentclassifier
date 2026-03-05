@@ -1,0 +1,6 @@
+intents:
+  check_balance:
+    description: "User wants to check their account balance"
+    entities:
+      account_type: "The type of account (e.g., savings, checking)"
+    endpoint: "https://api.bank.com/v1/balance"

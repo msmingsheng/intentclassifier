@@ -1,0 +1,8 @@
+intents:
+  send_payment:
+    description: "User wants to send money to someone"
+    entities:
+      recipient: "The name of the recipient"
+      amount: "The amount of money to send"
+      currency: "The currency for the payment"
+    endpoint: "https://api.payment.com/v1/send"
